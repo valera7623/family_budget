@@ -1,6 +1,6 @@
 # Карточка приложения в RuStore — «Семейный бюджет»
 
-Скопируйте тексты в RuStore Консоль. Package / applicationId: `com.familybudget.family_budget`.
+Скопируйте тексты в RuStore Консоль. Package / applicationId: `ru.aigardener.family_budget`.
 
 Политика конфиденциальности: https://valera7623.github.io/family_budget/
 

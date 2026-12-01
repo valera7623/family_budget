@@ -63,7 +63,7 @@ class DataPolicySection {
 const dataPolicySections = <DataPolicySection>[
   DataPolicySection(
     'Кто обрабатывает данные',
-    'Приложение «Семейный бюджет», пакет com.familybudget.family_budget. Учёт ведётся на телефоне, сервера приложения нет. По вопросам данных напишите на valera7623@gmail.com.',
+    'Приложение «Семейный бюджет», пакет ru.aigardener.family_budget. Учёт ведётся на телефоне, сервера приложения нет. По вопросам данных напишите на valera7623@gmail.com.',
   ),
   DataPolicySection(
     'Какие данные обрабатываются',

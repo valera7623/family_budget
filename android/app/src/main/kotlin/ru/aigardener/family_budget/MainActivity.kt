@@ -1,4 +1,4 @@
-package com.familybudget.family_budget
+package ru.aigardener.family_budget
 
 import io.flutter.embedding.android.FlutterActivity
 
