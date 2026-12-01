@@ -1,0 +1,1 @@
+enum RecurringConfirmMode { automatic, manual }
