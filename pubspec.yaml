@@ -1,7 +1,7 @@
 name: family_budget
 description: Офлайн-учёт семейных доходов и расходов.
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.14.0
@@ -10,6 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  firebase_analytics: 13.1.0
+  firebase_core: 5.2.0
   fl_chart: 1.1.1
   flutter_local_notifications: 23.0.3
   flutter_riverpod: ^3.5.0

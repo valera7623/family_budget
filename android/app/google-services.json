@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "183017372085",
+    "project_id": "family-budget-7623",
+    "storage_bucket": "family-budget-7623.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183017372085:android:12dc9b24b062cd9f1641fc",
+        "android_client_info": {
+          "package_name": "ru.aigardener.family_budget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKc0MqJ2Pv1XcXR8kX0Ytyenmt_rQ4D18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
